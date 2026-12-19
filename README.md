@@ -4,11 +4,13 @@ A simple idea for using a cloud service to make booking campus study rooms easie
 
 ## Problem
 
-_To be added (Issue #1)_
+Students often cannot tell which study rooms or equipment are free. Bookings are usually made on paper or by asking staff in person, which leads to double bookings and empty rooms. Students lose time searching, and staff have no single view of all bookings.
 
 ## Target Users
 
-_To be added (Issue #1)_
+- University students who need rooms for group work
+- Library and faculty staff who manage rooms and equipment
+- Instructors who need equipment for their sessions
 
 ## Proposed Idea
 
