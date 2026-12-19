@@ -1,2 +1,19 @@
-# cloud-campus-ideas
-A simple cloud-based idea for booking campus study rooms.
+# Study Room Booking - Cloud Campus Ideas
+
+A simple idea for using a cloud service to make booking campus study rooms easier.
+
+## Problem
+
+_To be added (Issue #1)_
+
+## Target Users
+
+_To be added (Issue #1)_
+
+## Proposed Idea
+
+_To be added (Issue #2)_
+
+## Benefits
+
+_To be added (Issue #2)_
